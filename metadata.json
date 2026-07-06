@@ -1,0 +1,6 @@
+{
+  "name": "FPS Meter",
+  "description": "A fully customizable, real-time authentic FPS Meter for Android. Includes real-time vsync tracking, customizable text colors and sizing, portrait/landscape optimization, and performance benchmarking logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
